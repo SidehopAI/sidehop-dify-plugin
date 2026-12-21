@@ -1,0 +1,11 @@
+.git/
+.gitignore
+.github/
+tests/
+__pycache__/
+*.pyc
+.DS_Store
+*.difypkg
+.venv/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,38 @@
+version: 0.1.0
+type: plugin
+author: sidehop
+name: sidehop
+label:
+  en_US: Sidehop
+  zh_Hans: Sidehop
+description:
+  en_US: GLM, DeepSeek, Kimi, MiniMax, Qwen, Gemma, GPT OSS and uncensored models behind one OpenAI-compatible API, with tool calling, streaming and JSON Schema output.
+  zh_Hans: 通过单一 OpenAI 兼容 API 使用 GLM、DeepSeek、Kimi、MiniMax、Qwen、Gemma、GPT OSS 及无审查模型，支持工具调用、流式输出和 JSON Schema 输出。
+icon: icon.svg
+tags:
+  - llm
+resource:
+  memory: 268435456
+  permission:
+    model:
+      enabled: true
+      llm: true
+plugins:
+  models:
+    - provider/sidehop.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: "1.0.0"
+created_at: 2026-12-21T00:00:00Z
+repo: https://github.com/hotairbag/sidehop-dify-plugin
+privacy: PRIVACY.md
+network:
+  domains:
+    - api.sidehop.com
