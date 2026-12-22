@@ -25,4 +25,4 @@ Prices: [sidehop.com/pricing](https://sidehop.com/pricing/). API docs: [sidehop.
 
 ## Source Repository
 
-Source code: [https://github.com/hotairbag/sidehop-dify-plugin](https://github.com/hotairbag/sidehop-dify-plugin)
+Source code: [https://github.com/SidehopAI/sidehop-dify-plugin](https://github.com/SidehopAI/sidehop-dify-plugin)

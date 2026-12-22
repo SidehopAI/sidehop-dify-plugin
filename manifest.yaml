@@ -31,7 +31,8 @@ meta:
     entrypoint: main
   minimum_dify_version: "1.0.0"
 created_at: 2026-12-21T00:00:00Z
-repo: https://github.com/hotairbag/sidehop-dify-plugin
+repo: https://github.com/SidehopAI/sidehop-dify-plugin
+contact: support@sidehop.com
 privacy: PRIVACY.md
 network:
   domains:

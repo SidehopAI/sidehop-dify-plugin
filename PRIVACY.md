@@ -14,4 +14,4 @@ The plugin has no analytics, telemetry or database of its own, and does not log 
 
 ## Processing by Sidehop
 
-Sidehop receives the requests above to authenticate the key, run the selected model and bill token usage. See the privacy policy on [sidehop.com](https://sidehop.com/) for how Sidehop processes and retains request data.
+Sidehop receives the requests above to authenticate the key, run the selected model and bill token usage. See the [Sidehop privacy policy](https://sidehop.com/privacy/) for how Sidehop processes and retains request data.
