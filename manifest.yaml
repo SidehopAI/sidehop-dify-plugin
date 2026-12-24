@@ -10,7 +10,7 @@ description:
   zh_Hans: 通过单一 OpenAI 兼容 API 使用 GLM、DeepSeek、Kimi、MiniMax、Qwen、Gemma、GPT OSS 及无审查模型，支持工具调用、流式输出和 JSON Schema 输出。
 icon: icon.svg
 tags:
-  - llm
+  - agent
 resource:
   memory: 268435456
   permission:

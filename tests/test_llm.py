@@ -91,7 +91,7 @@ def server(monkeypatch):
 
 def test_every_predefined_model_parses():
     schemas = _schemas()
-    assert len(schemas) == 33
+    assert len(schemas) == 34
     assert all(s.model_properties[ModelPropertyKey.MODE] == "chat" for s in schemas)
 
 
